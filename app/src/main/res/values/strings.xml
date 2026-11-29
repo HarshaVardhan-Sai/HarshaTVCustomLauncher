@@ -1,0 +1,3 @@
+<resources>
+    <string name="service_desc">Detects remote button presses so they can be remapped to launch apps.</string>
+</resources>

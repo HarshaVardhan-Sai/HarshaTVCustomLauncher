@@ -1,0 +1,24 @@
+# Gradle / build output
+.gradle/
+build/
+*.apk
+*.aab
+*.class
+
+# Machine-specific
+local.properties
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Signing / secrets
+*.jks
+*.keystore
+keystore.properties
+
+# Captures and logs
+*.log
+captures/
+*.png.tmp
