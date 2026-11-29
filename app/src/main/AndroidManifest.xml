@@ -14,7 +14,7 @@
     <application
         android:icon="@drawable/ic_launcher"
         android:banner="@drawable/tv_banner"
-        android:label="HarshaLauncher"
+        android:label="TV Home"
         android:theme="@android:style/Theme.Material.NoActionBar">
 
         <activity
@@ -46,9 +46,20 @@
         </receiver>
 
         <service
+            android:name=".TvScreensaver"
+            android:exported="true"
+            android:label="TV Home Screensaver"
+            android:permission="android.permission.BIND_DREAM_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.dreams.DreamService" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </service>
+
+        <service
             android:name=".KeyService"
             android:exported="true"
-            android:label="Harsha Launcher key capture"
+            android:label="TV Home key capture"
             android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
             <intent-filter>
                 <action android:name="android.accessibilityservice.AccessibilityService" />

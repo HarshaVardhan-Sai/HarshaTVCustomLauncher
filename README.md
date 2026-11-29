@@ -1,8 +1,8 @@
-# HarshaLauncher
+# TV Home
 
 A glossy, Fire-TV-style home screen and remote-button remapper for the Amazon Fire TV (tested on AFTNE4E43F, Fire OS 8 / Android 11).
 
-Fire OS ignores third-party home apps, so HarshaLauncher takes over the **Home** button with an accessibility service and gives you a fully customizable launcher: photo-slideshow wallpaper, small glass app tiles, a red-"1" 24-hour clock and per-button remapping.
+Fire OS ignores third-party home apps, so TV Home takes over the **Home** button with an accessibility service and gives you a fully customizable launcher: photo-slideshow wallpaper, small glass app tiles, a red-"1" 24-hour clock and per-button remapping.
 
 ## Features
 - **Photo wallpaper slideshow** from `/sdcard/Pictures/TVWall/` (blurred backdrop for portrait photos, accent colour follows the photo).
@@ -11,7 +11,7 @@ Fire OS ignores third-party home apps, so HarshaLauncher takes over the **Home**
 - **Rows of small tiles** (Favorites, More, ...): add, rename, reorder, custom icons, edit mode.
 - **All apps** grid with focus ring.
 - **Remote remapping**: assign any remote button to launch an app.
-- **Home takeover**: Home returns to HarshaLauncher instead of Amazon's launcher.
+- **Home takeover**: Home returns to TV Home instead of Amazon's launcher.
 - **Persistent settings**: stored on the TV and mirrored to `/sdcard/TVLauncher/config.json`.
 
 ## Requirements
@@ -34,10 +34,10 @@ E:\platform-tools\adb.exe -s $tv install -r app\build\outputs\apk\debug\app-debu
 ## One-time setup after every install
 ```powershell
 $adb="E:\platform-tools\adb.exe"; $tv="192.168.29.45:5555"
-& $adb -s $tv shell settings put secure enabled_accessibility_services com.harsha.tvremap/com.harsha.tvremap.KeyService
+& $adb -s $tv shell settings put secure enabled_accessibility_services com.tvhome.launcher/com.tvhome.launcher.KeyService
 & $adb -s $tv shell settings put secure accessibility_enabled 1
-& $adb -s $tv shell appops set com.harsha.tvremap MANAGE_EXTERNAL_STORAGE allow
-& $adb -s $tv shell am start -n com.harsha.tvremap/.MainActivity
+& $adb -s $tv shell appops set com.tvhome.launcher MANAGE_EXTERNAL_STORAGE allow
+& $adb -s $tv shell am start -n com.tvhome.launcher/.MainActivity
 ```
 Reinstalling or force-stopping unbinds the accessibility service, so re-run the first two lines.
 
@@ -56,7 +56,7 @@ Best results: **3840x2160 or 1920x1080, 16:9, JPEG, 1-3 MB**. Keep the subject i
 
 ## Project layout
 ```
-app/src/main/java/com/harsha/tvremap/
+app/src/main/java/com/tvhome/launcher/
   MainActivity.kt      home screen
   AllAppsActivity.kt   all-apps grid
   SettingsActivity.kt  settings

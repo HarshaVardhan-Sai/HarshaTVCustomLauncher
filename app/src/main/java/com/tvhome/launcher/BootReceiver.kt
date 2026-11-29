@@ -1,4 +1,4 @@
-package com.harsha.tvremap
+package com.tvhome.launcher
 
 import android.content.BroadcastReceiver
 import android.content.Context

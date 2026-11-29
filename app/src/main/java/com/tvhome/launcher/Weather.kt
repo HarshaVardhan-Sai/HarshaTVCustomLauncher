@@ -1,4 +1,4 @@
-package com.harsha.tvremap
+package com.tvhome.launcher
 
 import org.json.JSONObject
 import java.net.HttpURLConnection

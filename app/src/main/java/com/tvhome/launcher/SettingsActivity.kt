@@ -1,4 +1,4 @@
-package com.harsha.tvremap
+package com.tvhome.launcher
 
 import android.app.Activity
 import android.app.AlertDialog

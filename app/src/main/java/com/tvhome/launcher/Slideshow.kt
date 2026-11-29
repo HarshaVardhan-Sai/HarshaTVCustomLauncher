@@ -1,4 +1,4 @@
-package com.harsha.tvremap
+package com.tvhome.launcher
 
 import android.animation.ObjectAnimator
 import android.content.Context

@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.harsha.tvremap"
+    namespace = "com.tvhome.launcher"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.harsha.tvremap"
+        applicationId = "com.tvhome.launcher"
         minSdk = 22
         targetSdk = 30
         versionCode = 1
